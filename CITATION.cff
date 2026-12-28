@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use home-calculators-nim in your software, documentation, or research, please cite it using this metadata."
+title: "home-calculators-nim — Pure-Math Residential Calculators & OHQS v1.16.0 Validators for Nim"
+type: software
+version: "1.0.0"
+date-released: "2026-12-28"
+license: MIT
+repository-code: "https://github.com/instabids/home-calculators-nim"
+url: "https://instabids.github.io/"
+authors:
+  - name: "InstaBids Labs, Inc."
+    website: "https://instabids.ai"
+keywords:
+  - nim
+  - nimble
+  - home-improvement
+  - construction-calculator
+  - open-home-quote-standard
+  - civic-tech

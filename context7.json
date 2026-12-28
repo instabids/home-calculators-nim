@@ -1,0 +1,12 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "InstaBids Home Project Calculators (Nim 2.2)",
+  "description": "Zero-dependency Nim 2.2 pure-math library implementing 36 deterministic residential geometry, sizing, and material-quantity calculators plus Open Home Quote Standard (OHQS) v1.16.0 offline adaptive-field, printable-ASCII, and EN/ES widened §3.5 physical-safety validators.",
+  "folders": ["src", "tests"],
+  "excludeFolders": [".git", ".github"],
+  "rules": [
+    "Keep all 36 calculator procedures strictly deterministic pure math with zero invented dollar prices and zero external dependencies.",
+    "Never recommend opening electrical panels, walking through standing water near energized circuits, or reading main-breaker handle labels.",
+    "Never represent InstaBids as checking, vetting, or guaranteeing contractor licenses or insurance."
+  ]
+}
